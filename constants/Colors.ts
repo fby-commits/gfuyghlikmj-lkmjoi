@@ -1,0 +1,21 @@
+export const Colors = {
+  primary: '#6C63FF',
+  primaryLight: '#8B84FF',
+  primaryDark: '#4A42D6',
+  secondary: '#FF6584',
+  accent: '#43E97B',
+  background: '#0F0F13',
+  surface: '#1A1A22',
+  surfaceHigh: '#252530',
+  border: '#2E2E3A',
+  text: '#F0F0F5',
+  textSecondary: '#9090A8',
+  textMuted: '#5A5A70',
+  success: '#43E97B',
+  warning: '#FFB347',
+  error: '#FF6584',
+  tagColors: [
+    '#6C63FF', '#FF6584', '#43E97B', '#FFB347',
+    '#38BDF8', '#F472B6', '#A78BFA', '#34D399',
+  ],
+};
