@@ -15,7 +15,10 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.vibeshowcase.app"
+      "bundleIdentifier": "com.vibeshowcase.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -42,6 +45,12 @@
         "projectId": "cc272258-6c5f-4fff-bddb-b47c13e73a32"
       }
     },
-    "owner": "fby"
+    "owner": "fby",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/cc272258-6c5f-4fff-bddb-b47c13e73a32"
+    }
   }
 }
